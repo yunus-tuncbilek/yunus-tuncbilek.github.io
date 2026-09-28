@@ -43,6 +43,20 @@ export const siteConfig = {
       skills: ["Python", "RAG", "AI System Architecture"],
     },
     {
+      name:
+        "MicroFaaS — a Function-as-a-Service platform (Lambda-style) " +
+        "from scratch",
+      description:
+        "From-scratch Function-as-a-Service platform modeled on AWS Lambda: users deploy code as functions that run on demand in isolated containers. A custom scheduler routes invocations and keeps a warm pool of reusable containers, trading idle resources for lower cold-start latency.",
+      link: "https://github.com/yunus-tuncbilek/aws-lambda-clone",
+      skills: [
+        "Serverless",
+        "Containers",
+        "Scheduling",
+        "Distributed Systems"
+      ],
+    },
+    {
       name: "Glasshopper",
       description:
         "Co-founded online knowledge market for university extracurriculars. Architected and deployed a full-stack web app on Google Cloud Platform end-to-end, with a jQuery-based interactive front-end and a Node.js/MySQL backend.",
