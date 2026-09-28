@@ -42,11 +42,27 @@ export const siteConfig = {
       skills: ["Python", "Gurobi", "Linear Programming", "HPC"],
     },
     {
-      name: "Math-Mate",
+      name:
+        "LLM Instructor Platform — course-grounded AI tutors " +
+        "(Math-Mate, Legal Tutor)",
       description:
-        "AI tutoring assistant leveraging Retrieval-Augmented Generation (RAG) to give students context-aware, step-by-step explanations for their homework, plus a 'Teacher Review' module for auditing interactions and surfacing common learning roadblocks.",
+        "Gave Turkish law students their first AI tutor grounded in " +
+        "their own print textbooks. Teachers upload scanned course " +
+        "books; an OCR + multilingual-embedding pipeline makes them " +
+        "searchable, and the tutor answers only from that class's " +
+        "material, so students get citable answers instead of generic " +
+        "LLM guesses. Evolved from Math-Mate, a step-by-step math tutor, " +
+        "into a production GCP deployment with CI/CD.",
+      note: "Math-Mate is open source; Legal Tutor is a private repo",
       link: "https://github.com/yunus-tuncbilek/math-mate",
-      skills: ["Python", "RAG", "AI System Architecture"],
+      skills: [
+        "Python",
+        "RAG",
+        "LLM Application Architecture",
+        "OCR",
+        "Embeddings",
+        "Google Cloud Platform",
+      ],
     },
     {
       name:
