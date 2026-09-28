@@ -39,7 +39,7 @@ export const siteConfig = {
       name: "Math-Mate",
       description:
         "AI tutoring assistant leveraging Retrieval-Augmented Generation (RAG) to give students context-aware, step-by-step explanations for their homework, plus a 'Teacher Review' module for auditing interactions and surfacing common learning roadblocks.",
-      link: "",
+      link: "https://github.com/yunus-tuncbilek/math-mate",
       skills: ["Python", "RAG", "AI System Architecture"],
     },
     {
