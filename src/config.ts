@@ -10,7 +10,7 @@ export const siteConfig = {
     github: "https://github.com/yunus-tuncbilek",
   },
   aboutMe:
-    "Yale CS & Math grad who recognized that a long-standing problem in US Census employment data was really a linear program — the Gurobi solver I built cut per-year runtime from over two days to twenty minutes, replaced an approximate method with exact solutions, and produced a dataset now used across spatial economics. Also shipped an open-source C++/ROS computer-vision wrapper on pre-release social robotics hardware, and spent two years teaching competition-level algorithms after graduate work in analytic number theory. Currently building RAG-powered tutoring tools; looking for backend or optimization-heavy engineering.",
+    "Yale CS & Math grad who recognized that a long-standing problem in US Census employment data was really a linear program — the Gurobi solver I built cut per-year runtime from over two days to twenty minutes, replaced an approximate method with exact solutions, and produced a dataset now used across spatial economics. Also shipped an open-source C++/ROS computer-vision wrapper on pre-release social robotics hardware, and spent two years teaching competition-level algorithms after graduate work in analytic number theory. Currently building RAG-powered tutoring tools.",
   skills: [
     "Python",
     "Java",
