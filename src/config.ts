@@ -10,7 +10,17 @@ export const siteConfig = {
     github: "https://github.com/yunus-tuncbilek",
   },
   aboutMe:
-    "Yale CS & Math grad who recognized that a long-standing problem in US Census employment data was really a linear program — the Gurobi solver I built cut per-year runtime from over two days to twenty minutes, replaced an approximate method with exact solutions, and produced a dataset now used across spatial economics. Also shipped an open-source C++/ROS computer-vision wrapper on pre-release social robotics hardware, and spent two years teaching competition-level algorithms after graduate work in analytic number theory. Currently building RAG-powered tutoring tools.",
+    "Backend and optimization engineer with 2+ years of full-time SDE " +
+    "experience; Yale CS & Math grad who recognized that a long-standing " +
+    "problem in US Census employment data was really a linear program — " +
+    "the Gurobi solver I built cut per-year runtime from over two days to " +
+    "twenty minutes (~150x speedup), replaced the field's approximate " +
+    "method with exact solutions, and produced a dataset now used across " +
+    "spatial economics. Also shipped an open-source C++/ROS " +
+    "computer-vision wrapper on pre-release social robotics hardware, and " +
+    "spent two years teaching competition-level algorithms after graduate " +
+    "work in analytic number theory. Currently building RAG-powered " +
+    "tutoring tools.",
   skills: [
     "Python",
     "Java",
@@ -23,10 +33,16 @@ export const siteConfig = {
     "LLM Application Architecture",
     "Serverless/FaaS",
     "Containers",
+    "VMs",
     "Google Cloud Platform",
     "Node.js",
+    "Robot Operating System (ROS)",
+    "OpenCV",
     "Gurobi",
     "MySQL",
+    "Data Structures & Algorithms",
+    "Code Reviews",
+    "Git",
     "Linear Programming",
     "Optimization",
     "Extremal Graph Theory",
@@ -36,7 +52,15 @@ export const siteConfig = {
     {
       name: "US Census Employment Data Recovery Solver",
       description:
-        "Linear programming solver in Python/Gurobi recovering the ~60% of US Census county-industry employment cells suppressed for confidentiality, using the data's nested geographic and industry hierarchies as constraints. Cut per-year runtime from two days to twenty minutes; underpins a public 1975-2016 county panel used in spatial economics.",
+        "Linear programming solver in Python/Gurobi recovering the ~60% of " +
+        "US Census county-industry employment cells suppressed for " +
+        "confidentiality, using the data's nested geographic and industry " +
+        "hierarchies as constraints. Cut per-year runtime from two days to " +
+        "twenty minutes; produced the first dataset with fully imputed " +
+        "values for every suppressed cell across all years of the County " +
+        "Business Patterns (1975-2016) — a complete, research-ready panel " +
+        "now used by 250+ academic researchers in spatial and labor " +
+        "economics.",
       note: "In support of the research of Eckert, Fort, Schott & Yang (Yale, Dartmouth, Columbia)",
       link: "https://www.nber.org/papers/w26632",
       skills: ["Python", "Gurobi", "Linear Programming", "HPC"],
@@ -51,8 +75,12 @@ export const siteConfig = {
         "books; an OCR + multilingual-embedding pipeline makes them " +
         "searchable, and the tutor answers only from that class's " +
         "material, so students get citable answers instead of generic " +
-        "LLM guesses. Evolved from Math-Mate, a step-by-step math tutor, " +
-        "into a production GCP deployment with CI/CD.",
+        "LLM guesses. Teachers also set custom instructions controlling " +
+        "the AI's tone, pedagogical approach, and how it guides students " +
+        "toward answers without revealing them outright — control most " +
+        "off-the-shelf AI tutors don't expose. Evolved from Math-Mate, a " +
+        "step-by-step math tutor (solo project, 2025-2026), into a " +
+        "production GCP deployment with CI/CD.",
       note: "Math-Mate is open source; Legal Tutor is a private repo",
       link: "https://github.com/yunus-tuncbilek/math-mate",
       skills: [
@@ -81,7 +109,14 @@ export const siteConfig = {
     {
       name: "Glasshopper",
       description:
-        "Co-founded online knowledge market for university extracurriculars. Architected and deployed a full-stack web app on Google Cloud Platform end-to-end, with a jQuery-based interactive front-end and a Node.js/MySQL backend.",
+        "Co-founded and led engineering for an online knowledge market " +
+        "for university extracurriculars — the first public platform " +
+        "letting Yale students give structured feedback on " +
+        "extracurriculars, alongside one of the first comprehensive " +
+        "directories of all campus organizations. Architected and " +
+        "deployed a full-stack web app on Google Cloud Platform " +
+        "end-to-end, with a jQuery-based interactive front-end and a " +
+        "Node.js/MySQL backend.",
       link: "",
       skills: ["Node.js", "MySQL", "jQuery", "Google Cloud Platform"],
     },
@@ -96,12 +131,34 @@ export const siteConfig = {
   experience: [
     {
       company: "Zhuge Academy Education",
-      title: "Competitive Programming Coach",
+      title: "Head of Computer Science, Programming Instructor",
       dateRange: "Sep 2024 - Jun 2026",
       bullets: [
-        "Promoted to Head of Computer Science; established code review standards, led architecture discussions, and delivered 12 weekly technical knowledge-sharing sessions",
-        "Architected technical modules covering advanced Data Structures and Algorithms for competitions like the Canadian Computing Competition (CCC) Senior Level",
-        "Taught 12 concurrent technical courses as sole instructor, achieving a 100% retention rate in Fall 2025",
+        "Promoted to Head of Computer Science for driving instructional " +
+          "excellence in CS; established code review standards, led " +
+          "architecture discussions, and delivered 6 weekly technical " +
+          "knowledge-sharing sessions that measurably raised overall " +
+          "code quality",
+        "Architected technical modules covering advanced Data Structures " +
+          "and Algorithms, along with 200+ LeetCode Medium/Hard problems, " +
+          "for competitions like the Canadian Computing Competition (CCC) " +
+          "Senior Level, driving nearly all students to advance a full " +
+          "CCC level (Beginner to Junior or Junior to Senior)",
+        "Taught 10+ concurrent technical courses as sole instructor, " +
+          "achieving a 100% retention rate in Fall 2025",
+      ],
+    },
+    {
+      company: "Department of Mathematics, University of Wisconsin-Madison",
+      title: "Graduate Teaching Assistant",
+      dateRange: "Aug 2019 - May 2023",
+      bullets: [
+        "Earned the Exceptional Teaching Award after serving as the sole " +
+          "instructor for two math courses",
+        "Facilitated technical discussion sections for CS 435 " +
+          "(Introduction to Modern Cryptography), focused on the " +
+          "transition from theoretical primitives to provably secure " +
+          "architectures",
       ],
     },
     {
@@ -109,10 +166,33 @@ export const siteConfig = {
       title: "Research Consultant (Software & Systems Engineering)",
       dateRange: "May 2016 - Jul 2019",
       bullets: [
+        "Recognized that a long-standing US Census data-imputation " +
+          "problem (60% of cells suppressed for confidentiality) could be " +
+          "formulated as a linear program",
         "Architected a high-performance linear programming solver in Python, migrating a legacy optimization framework to a 100% complete solution across all historical data",
-        "Engineered a 1000x+ runtime optimization by rewriting the legacy solver to leverage Gurobi on Yale's HPC clusters",
+        "Engineered a ~150x runtime optimization (2 days to 20 minutes " +
+          "per year) by rewriting the legacy solver to leverage Gurobi on " +
+          "Yale's HPC clusters",
+        "Co-created a public dataset spanning 42 years — 150M recovered " +
+          "cell-values — now a standard dataset in spatial and labor " +
+          "economics",
         "Designed and published a generalized combinatorial optimization package used for large-scale geographic simulations in spatial economics",
-        "Authored core algorithmic systems for peer-reviewed research generating 200+ citations to date (NBER Working Paper w26632)",
+        "Authored core algorithmic systems for peer-reviewed research " +
+          "generating 250+ citations to date (NBER Working Paper w26632)",
+      ],
+    },
+    {
+      company: "Carnegie Mellon University",
+      title:
+        "Research Assistant, Summer Undergraduate Applied Mathematics " +
+        "Institute",
+      dateRange: "May 2017 - Jul 2017",
+      bullets: [
+        "Selected for a summer research institute focused on extremal " +
+          "graph theory and discrete mathematics",
+        "Co-authored peer-reviewed research \"Anti-Ramsey Multiplicities\" " +
+          "(arXiv:1801.00474), solving open problems on edge-coloring " +
+          "properties of complete graphs",
       ],
     },
     {
@@ -122,30 +202,38 @@ export const siteConfig = {
       bullets: [
         "Engineered a high-performance, open-source ROS wrapper in C++ integrating a legacy computer-vision face-tracker into pre-release social robotics hardware (Jibo)",
         "Optimized multi-modal data pipelines using linear algebra to translate raw spatial coordinates into real-time face orientation and attention metrics",
-        "Architected low-latency software components for interactive games supporting cognitive development milestones for children with ADHD",
+        "Architected low-latency software components for interactive " +
+          "games supporting cognitive development milestones for children " +
+          "with ADHD, culminating in a successful production launch",
+        "Maintained clean code standards and version control, publishing " +
+          "the core integration framework as an open-source contribution",
       ],
     },
   ],
   education: [
     {
       school: "University of Wisconsin-Madison",
-      degree: "Graduate Studies in Mathematics (PhD Program), Analytic Number Theory",
-      dateRange: "Aug 2019 - Jul 2023",
+      degree: "Masters in Mathematics",
+      dateRange: "Sep 2019 - Jul 2023",
       achievements: [
+        "Master of Arts in Mathematics, GPA 3.625 (Dec 2022)",
+        "Graduate Studies in Mathematics (PhD Program – Incomplete), " +
+          "Analytic Number Theory, GPA 3.750",
         "Passed all doctoral qualifying examinations required for PhD Candidacy",
         "Completed 64 credits (22 courses) of advanced graduate coursework",
-        "Master of Arts in Mathematics, GPA 3.625 (Dec 2022)",
         "Earned the Exceptional Teaching Award as Graduate Teaching Assistant",
       ],
     },
     {
       school: "Yale University",
       degree: "B.S. in Computer Science and Mathematics",
-      dateRange: "2014 - May 2018",
+      dateRange: "Sep 2014 - May 2018",
       achievements: [
         "GPA 3.83",
-        "Distinction in the Major",
+        "Distinction in the Major (A or A- in three-quarters of major " +
+          "credits)",
         "Cum Laude (Top 30 percent of the graduating class in GPA)",
+        "Top 500, Putnam Mathematics Competition (2017)",
       ],
     },
   ],
