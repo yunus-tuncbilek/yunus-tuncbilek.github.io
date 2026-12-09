@@ -19,8 +19,7 @@ export const siteConfig = {
     "spatial economics. Also shipped an open-source C++/ROS " +
     "computer-vision wrapper on pre-release social robotics hardware, and " +
     "spent two years teaching competition-level algorithms after graduate " +
-    "work in analytic number theory. Currently building RAG-powered " +
-    "tutoring tools.",
+    "work in analytic number theory.",
   skills: [
     "Python",
     "Java",
